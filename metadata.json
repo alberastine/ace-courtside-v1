@@ -1,0 +1,6 @@
+{
+  "name": "Ace Courtside",
+  "description": "An online booking system for a pickleball facility featuring real-time schedule sync, double-booking prevention, and an admin verification dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
